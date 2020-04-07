@@ -2,12 +2,12 @@
 
 ## Documentation
 
-### SmartRedeem Entities
+#### SmartRedeem Entities
 * [Auctions](Auctions)
 
 ***
 
-### Teamcity Builds
+#### Teamcity Builds
 * [CI Builds - AT Suite](Acceptance-Tests-Suite)
 * [Staging Builds](Staging-Builds)
 * [Performance Builds](Performance-Builds)
@@ -15,12 +15,12 @@
 
 ***
 
-### Github
+#### Github
 * [Github Actions](Github-Actions)
 
 ***
 
-### Maintenance Pages
+#### Maintenance Pages
 * [Settings](Maintenance-Pages-Settings)
 * [HTML page](Maintenance-Pages-HTML)
 * [Python script](Maintenance-Pages-Script)
