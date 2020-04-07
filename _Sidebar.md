@@ -1,1 +1,1 @@
-![Image](https://dev.w3.org/SVG/tools/svgweb/samples/svg-files/410.svg)
+![./resources/410.svg|alt="Image"|height=100px|width=100px](./resources/410.svg)
