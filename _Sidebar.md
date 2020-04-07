@@ -1,1 +1,1 @@
-![./resources/410.svg|alt="Image"|height=100px|width=100px](./resources/410.svg)
+[[[alt=Image|height=100px|width=100px]]](./resources/410.svg)
