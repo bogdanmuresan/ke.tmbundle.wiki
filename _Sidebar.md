@@ -10,4 +10,4 @@
 
   * [Acceptance](./Test/Test.md)
   * [Test](Test)
-  * [Test2](Third Page)
+  * [Test2](Third-Page)
