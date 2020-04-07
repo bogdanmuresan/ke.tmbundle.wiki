@@ -1,13 +1,26 @@
 ![Logo](./resources/410.svg)
 
-### TeamCity Builds
+## Documentation
+
+### SmartRedeem Entities
+* [Auctions](Auctions)
 
 ***
 
-#### CI
+### Teamcity Builds
+* [CI Builds - AT Suite](Acceptance-Tests-Suite)
+* [Staging Builds](Staging-Builds)
+* [Performance Builds](Performance-Builds)
+* [Production Builds](Production-Builds)
 
 ***
 
-  * [Acceptance](./Test/Test.md)
-  * [Test](Test)
-  * [Test2](Third-Page)
+### Github
+* [Github Actions](Github-Actions)
+
+***
+
+### Maintenance Pages
+* [Settings](Maintenance-Pages-Settings)
+* [HTML page](Maintenance-Pages-HTML)
+* [Python script](Maintenance-Pages-Script)
